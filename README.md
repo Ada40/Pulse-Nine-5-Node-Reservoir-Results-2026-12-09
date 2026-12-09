@@ -1,9 +1,27 @@
 # Pulse Nine 5-Node Distributed Physical Reservoir Results
 
-**Author:** Adam Lee Hatchett  
+**Author / Copyright Holder:** Adam Lee Hatchett  
 **Location:** Hampton Roads, Virginia, USA  
 **Date of Record:** 2026-12-09  
-**Purpose:** Immutable GitHub + blockchain-ready timestamp of original experimental results for prior-art / proof-of-existence.
+**Purpose:** Immutable public timestamp of original experimental results for prior-art / proof-of-existence under the name of the inventor.
+
+---
+
+## Copyright & Licensing Notice
+
+**© 2026 Adam Lee Hatchett. All Rights Reserved.**
+
+This repository and all contents (text, data, architectural descriptions, experimental results, methods, and any related materials) are the exclusive intellectual property of Adam Lee Hatchett.
+
+- No commercial use, reproduction, distribution, modification, or creation of derivative works is permitted without a prior written commercial license agreement.
+- No permission is granted for incorporation into commercial products, services, AI systems, or research programs intended for commercial advantage.
+- Unauthorized commercial exploitation will be treated as infringement. The copyright holder reserves all rights to seek damages, disgorgement of profits, injunctive relief, and any other remedies available under law.
+
+Licensing terms, fees, and scope are negotiable and will be set by written agreement only. There is currently no standard published price; contact the copyright holder to discuss.
+
+The public availability of this repository is solely for establishing priority of invention and creating a clear, dated public record. It does **not** grant any license, express or implied.
+
+See the `LICENSE` file in this repository for the full notice.
 
 ---
 
@@ -55,6 +73,8 @@ To resolve the distinction between bit-level operations and fluid ticks, we quan
 
 This repository was created and committed on **2026-12-09** under the GitHub account **Ada40** (Adam Lee Hatchett) as public, permanent evidence of the existence of these results on that date.
 
-**Recommended next step for stronger blockchain anchoring:** Hash this README (or the full repository) with SHA-256 and submit the hash to OpenTimestamps (opentimestamps.org) or an equivalent Bitcoin/Base anchoring service. The resulting .ots proof file can be added to this repository in a follow-up commit.
+SHA-256 of the original results text (as provided by the author): `958da6d33bdb0c4998382f53491e4a81573f041be5d9dc42ccfa38d3bd917b12`
 
-© 2026 Adam Lee Hatchett. All rights reserved. This document constitutes prior art disclosure for the Pulse Nine (φ₉) physical reservoir computing architecture and Adaptive Switching (γ) mechanism.
+**Blockchain status:** OpenTimestamps / Bitcoin confirmation pending as of 2026-12-09.
+
+© 2026 Adam Lee Hatchett. All Rights Reserved.
